@@ -1,0 +1,10 @@
+{
+  "app": "noowxela",
+  "tools": [
+    "python3"
+  ],
+  "requiredFiles": [
+    "README.md"
+  ],
+  "check": "python3 scripts/check-profile.py"
+}
